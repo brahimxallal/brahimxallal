@@ -39,4 +39,3 @@ A restaurant-service robot shown on Wataniya 2 TV in 2018, first prize in roboti
 - LinkedIn: [linkedin.com/in/brahimxallal](https://www.linkedin.com/in/brahimxallal)
 - Public code: [Phalanx SSRF](https://github.com/brahimxallal/phalanx-ssrf), a Python tool for authorized SSRF testing
 
-Pocket Agent and TaffTracker are private for now. Ask me for a demo.
