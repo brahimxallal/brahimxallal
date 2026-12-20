@@ -8,17 +8,19 @@ I'm open to embedded, robotics and AI agent roles. Reach me by [email](mailto:br
 
 #### What I'm building
 
-<picture>
+<a href="https://github.com/brahimxallal/Pocket-Agent">
+  <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pocket-agent-dark.png">
   <img src="assets/pocket-agent-light.png" alt="Pocket Agent. A yellow Pocket with glasses-shaped eyes, wired to a PC whose pointer it moves." width="100%">
-</picture>
+</picture></a>
 
 An ESP32-S3 captures the PC's screen at 1080p and an ATmega32U4 shows up as its USB keyboard and mouse, so nothing gets installed on that PC. My MCP server gives the agent six tools, and every action waits for my OK by default or (Fully Autonomous).
 
-<picture>
+<a href="https://github.com/brahimxallal/TaffTracker">
+  <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tafftracker-dark.png">
   <img src="assets/tafftracker-light.png" alt="TaffTracker. A pose skeleton held in a green lock box, its earlier positions fading behind it." width="100%">
-</picture>
+</picture></a>
 
 It follows a person or a dog. YOLO pose runs on TensorRT on the PC, and an ESP32-S3 drives the two servos at 200 Hz. On 1080p60 video it runs at about 59 FPS, with about 10 ms of PC-side latency. I trained the dog pose model myself. More than 600 pytest tests run on a CPU, with TensorRT and CUDA stubbed out.
 
