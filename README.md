@@ -22,7 +22,7 @@ An ESP32-S3 captures the PC's screen at 1080p and an ATmega32U4 shows up as its 
   <img src="assets/tafftracker-light.png" alt="TaffTracker. A pose skeleton held in a green lock box, its earlier positions fading behind it." width="100%">
 </picture></a>
 
-It follows a person or a dog. YOLO pose runs on TensorRT on the PC, and an ESP32-S3 drives the two servos at 200 Hz. On 1080p60 video it runs at about 59 FPS, with about 10 ms of PC-side latency. I trained the dog pose model myself. More than 600 pytest tests run on a CPU, with TensorRT and CUDA stubbed out.
+It follows a person or a dog. YOLO pose runs on TensorRT on the PC, and an ESP32-S3 drives the two servos at 200 Hz. On 1080p60 video it runs at about 59 FPS, with about 10 ms of PC-side latency. I trained the dog pose model myself.
 
 #### Earlier
 
