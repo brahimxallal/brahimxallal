@@ -1,6 +1,6 @@
 ### Hi, I'm Brahim 👋
 
-Embedded and robotics developer · Business Intelligence student at FSEG Nabeul (Licence expected June 2027)
+Embedded and robotics developer 
 
 I build robots and the firmware that runs them, and lately the AI agents that control them. I've been building hardware since 2018, in Hammam-Lif, Tunisia 🇹🇳.
 
