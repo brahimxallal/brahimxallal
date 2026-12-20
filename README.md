@@ -13,7 +13,7 @@ I'm open to embedded, robotics and AI agent roles. Reach me by [email](mailto:br
   <img src="assets/pocket-agent-light.png" alt="Pocket Agent. A yellow Pocket with glasses-shaped eyes, wired to a PC whose pointer it moves." width="100%">
 </picture>
 
-An ESP32-S3 captures the PC's screen at 1080p and an ATmega32U4 shows up as its USB keyboard and mouse, so nothing gets installed on that PC. My MCP server gives the agent six tools, and every action waits for my OK by default.
+An ESP32-S3 captures the PC's screen at 1080p and an ATmega32U4 shows up as its USB keyboard and mouse, so nothing gets installed on that PC. My MCP server gives the agent six tools, and every action waits for my OK by default or (Fully Autonomous).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tafftracker-dark.png">
