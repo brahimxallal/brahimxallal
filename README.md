@@ -26,7 +26,7 @@ It follows a person or a dog. YOLO pose runs on TensorRT on the PC, and an ESP32
 
 #### Earlier
 
-A restaurant-service robot shown on Wataniya 2 TV in 2018, first prize in robotics at ISET Radès in 2019, and a firefighting robot driven over the internet in 2020. In 2022 I built the hardware and firmware of an RFID door access prototype for Naro Team.
+A restaurant-service robot shown on Wataniya 2 TV in 2018, first prize in robotics at ISET Radès in 2019, and a firefighting robot driven over the internet in 2020. In 2022 I built the hardware and firmware of an RFID door access prototype.
 
 #### Tools
 
