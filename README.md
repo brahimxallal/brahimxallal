@@ -2,7 +2,7 @@
 
 Embedded and robotics developer 
 
-I build robots and the firmware that runs them, and lately the AI agents that control them. I've been building hardware since 2018, in Hammam-Lif, Tunisia 🇹🇳.
+I build robots and the firmware that runs them, and lately the AI agents that control them. Started as a kid breaking radios to rebuild them. The only difference now is they usually turn back on.
 
 I'm open to embedded, robotics and AI agent roles. Reach me by [email](mailto:brahimxallal@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/brahimxallal).
 
