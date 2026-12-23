@@ -1,6 +1,6 @@
 ### Hi, I'm Brahim 👋
 
-Embedded and robotics developer 
+Embedded and robotics developer
 
 I build robots and the firmware that runs them, and lately the AI agents that control them. Started as a kid breaking radios to rebuild them. The only difference now is they usually turn back on.
 
@@ -24,9 +24,17 @@ An ESP32-S3 captures the PC's screen at 1080p and an ATmega32U4 shows up as its 
 
 It follows a person or a dog. YOLO pose runs on TensorRT on the PC, and an ESP32-S3 drives the two servos at 200 Hz. On 1080p60 video it runs at about 59 FPS, with about 10 ms of PC-side latency. I trained the dog pose model myself.
 
+<a href="https://github.com/brahimxallal/StageRig">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stagerig-dark.png">
+  <img src="assets/stagerig-light.png" alt="StageRig. A phone with eight pads, wired to a piano keyboard. The lit pad and the lit key have the same colour." width="100%">
+</picture></a>
+
+I also play keys. StageRig lets me switch sounds, mix and record in Ableton Live from my phone's browser. When I type a song title, it gets the recording and shows the chords while it plays. There's a Windows installer and a demo that runs without Ableton.
+
 #### Earlier
 
-A restaurant-service robot shown on Wataniya 2 TV in 2018, first prize in robotics at ISET Radès in 2019, and a firefighting robot driven over the internet in 2020. In 2022 I built the hardware and firmware of an RFID door access prototype.
+A restaurant-service robot shown on Wataniya 2 TV in 2018, first prize in robotics at ISET Radès in 2019, and a firefighting robot driven over the internet in 2020. In 2022 I built the hardware and firmware of an RFID door access prototype. I also wrote [Phalanx SSRF](https://github.com/brahimxallal/phalanx-ssrf), a Python tool for authorized SSRF testing.
 
 #### Tools
 
@@ -34,10 +42,3 @@ A restaurant-service robot shown on Wataniya 2 TV in 2018, first prize in roboti
 - Vision and control: Python, OpenCV, YOLO, ONNX, TensorRT, Kalman filtering
 - Wiring and links: I2C, UART, PWM, USB serial, Wi-Fi UDP, WebSockets
 - Around the code: pytest, ruff, mypy, Git, Linux
-
-#### Links
-
-- Email: [brahimxallal@gmail.com](mailto:brahimxallal@gmail.com)
-- LinkedIn: [linkedin.com/in/brahimxallal](https://www.linkedin.com/in/brahimxallal)
-- Public code: [Phalanx SSRF](https://github.com/brahimxallal/phalanx-ssrf), a Python tool for authorized SSRF testing
-
