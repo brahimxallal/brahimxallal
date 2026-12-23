@@ -27,10 +27,10 @@ It follows a person or a dog. YOLO pose runs on TensorRT on the PC, and an ESP32
 <a href="https://github.com/brahimxallal/StageRig">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stagerig-dark.png">
-  <img src="assets/stagerig-light.png" alt="StageRig. A phone with eight pads, wired to a piano keyboard. The lit pad and the lit key have the same colour." width="100%">
+  <img src="assets/stagerig-light.png" alt="StageRig. Piano keys that turn into a film strip, each picture a little closer to one red key." width="100%">
 </picture></a>
 
-I also play keys. StageRig lets me switch sounds, mix and record in Ableton Live from my phone's browser. When I type a song title, it gets the recording and shows the chords while it plays. There's a Windows installer and a demo that runs without Ableton.
+I also play keys. I tap Record once on my phone, and StageRig plays the song in Ableton Live, films me with a second phone and edits the whole video by itself. It lines up Live's sound with the picture and zooms in slowly on the downbeats. The same phone switches my sounds, mixes, and shows the chords of the song while it plays.
 
 #### Earlier
 
