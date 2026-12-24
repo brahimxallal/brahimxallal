@@ -24,13 +24,13 @@ An ESP32-S3 captures the PC's screen at 1080p and an ATmega32U4 shows up as its 
 
 It follows a person or a dog. YOLO pose runs on TensorRT on the PC, and an ESP32-S3 drives the two servos at 200 Hz. On 1080p60 video it runs at about 59 FPS, with about 10 ms of PC-side latency. I trained the dog pose model myself.
 
-<a href="https://github.com/brahimxallal/StageRig">
+<a href="https://github.com/brahimxallal/Third-Hand">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stagerig-dark.png">
-  <img src="assets/stagerig-light.png" alt="StageRig. Piano keys that turn into a film strip, each picture a little closer to one red key." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/third-hand-dark.png">
+  <img src="assets/third-hand-light.png" alt="Third Hand. A clip stand, like the one on a soldering bench, holds a phone over piano keys." width="100%">
 </picture></a>
 
-I also play keys. I tap Record once on my phone, and StageRig plays the song in Ableton Live, films me with a second phone and edits the whole video by itself. It lines up Live's sound with the picture and zooms in slowly on the downbeats. The same phone switches my sounds, mixes, and shows the chords of the song while it plays.
+I also play keys. I tap Record once on my phone, and Third Hand plays the song in Ableton Live, films me with a second phone and edits the whole video by itself. It lines up Live's sound with the picture and zooms in slowly on the downbeats. The same phone switches my sounds, mixes, and shows the chords of the song while it plays.
 
 #### Earlier
 
